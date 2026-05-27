@@ -1,0 +1,7 @@
+La ruta POST /reporte permite que un usuario envíe información al servidor mediante un 
+mensaje. El servidor recibe el mensaje y responde confirmando que el reporte fue recibido 
+correctamente en formato JSON.
+
+En una aplicación comunitaria podría servir para que las personas reporten problemas, 
+hagan solicitudes, envíen sugerencias o comuniquen situaciones importantes a la comunidad 
+o a los administradores
